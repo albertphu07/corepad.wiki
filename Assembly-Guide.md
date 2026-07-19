@@ -22,3 +22,5 @@ Now we Solder the switches to the board! It is recommended that you use tape to 
 <br>
 ### Step 3 The final bit!
 Finally almost done! Now to solder the oled to the pcb! 
+
+Now Lets Flash Our Firmware!
