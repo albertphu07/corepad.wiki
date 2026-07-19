@@ -24,3 +24,4 @@ Now we Solder the switches to the board! It is recommended that you use tape to 
 Finally almost done! Now to solder the oled to the pcb! 
 
 Now Lets Flash Our Firmware!
+[Creating your Firmware](https://github.com/albertphu07/corepad/wiki/Setting-It-Up)
