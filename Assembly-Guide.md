@@ -6,3 +6,19 @@ Before we apply the solder we need to heat up the joint first as shown in Image 
 <img width="500" height="500" alt="IMG_7684" src="https://github.com/user-attachments/assets/dda739aa-7b9b-431c-86dc-4f7db2826bf7" /> (Image A)
 <br>
 <img width="500" height="500" alt="IMG_7685" src="https://github.com/user-attachments/assets/d981309e-d126-41f3-8c37-af16f32833c4" /> (Image B)
+
+## Building your kit!
+### Step 1
+Great Now that we know the basics of soldering lets start by soldiering our SEED STUDIO XIAO RP2040 Headers and solder it to the board! (TM) (Image C)
+<br>
+<img width="5184" height="3456" alt="IMG_7682" src="https://github.com/user-attachments/assets/3b347ce4-9669-4c45-8a9b-521249292e1d" /> (Image C)
+<br>
+<br>
+### Step 2
+Now we Solder the switches to the board! It is recommended that you use tape to hold them in place before soldering! (Image D)
+<br>
+<img width="5184" height="3456" alt="IMG_7686" src="https://github.com/user-attachments/assets/d4b559dc-f6db-46ea-858b-e51bdb7bce83" />
+<br>
+<br>
+### Step 3 The final bit!
+Finally almost done! Now to solder the oled to the pcb! 
