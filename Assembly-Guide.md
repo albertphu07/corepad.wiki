@@ -17,7 +17,7 @@ Great Now that we know the basics of soldering lets start by soldiering our SEED
 ### Step 2
 Now we Solder the switches to the board! It is recommended that you use tape to hold them in place before soldering! (Image D)
 <br>
-<img width="500" height="500" alt="IMG_7686" src="https://github.com/user-attachments/assets/d4b559dc-f6db-46ea-858b-e51bdb7bce83" />
+<img width="500" height="500" alt="IMG_7686" src="https://github.com/user-attachments/assets/d4b559dc-f6db-46ea-858b-e51bdb7bce83" /> (Image D)
 <br>
 <br>
 ### Step 3 The final bit!
