@@ -15,7 +15,7 @@ Great Now that we know the basics of soldering lets start by soldiering our SEED
 <br>
 <br>
 ### Step 2
-Now we Solder the switches to the board! It is recommended that you use tape to hold them in place before soldering! (Image D)
+Now we Solder the switches to the board! It is recommended that you use tape to hold them in place before soldering! If you are 3d printing a case for it place the plate on the pcb and press the switches into the plate it should fit snug (Image D)
 <br>
 <img width="500" height="500" alt="IMG_7686" src="https://github.com/user-attachments/assets/d4b559dc-f6db-46ea-858b-e51bdb7bce83" /> (Image D)
 <br>
