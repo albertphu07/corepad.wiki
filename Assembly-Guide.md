@@ -21,7 +21,9 @@ Now we Solder the switches to the board! It is recommended that you use tape to 
 <br>
 <br>
 ### Step 3 The final bit!
-Finally almost done! Now to solder the oled to the pcb! 
+Finally almost done! Now to solder the oled to the pcb! Your final Product should look like this! 
+<img width="780" height="439" alt="image" src="https://github.com/user-attachments/assets/74c07ce4-0467-4a19-8def-8f3fb0f8023a" />
+
 
 Now Lets Flash Our Firmware!
 [Creating your Firmware](https://github.com/albertphu07/corepad/wiki/Setting-It-Up)
