@@ -6,7 +6,7 @@ Get started here!
 
 Components I did not create: 
 
-Reddragon switches 3x
+Reddragon switches 3x (your kit includes holy panda v3's) 
 
 XIAO RP2040
 
